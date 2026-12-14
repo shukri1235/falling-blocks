@@ -26,6 +26,8 @@ A browser falling-block puzzle game. The spec is docs/SPEC.md: read it before st
 
 - Never commit to main. One issue = one branch = one PR.
   The single exception is the initial project scaffold commit, which goes on main.
+- Never merge PRs. The user reviews and merges every PR on GitHub. main is protected:
+  merging needs a PR with the CI "check" job green.
 - Branch names: feat/<issue>-<slug> or fix/<issue>-<slug>
 - Commit messages: feat: ..., fix: ..., test: ..., chore: ... and reference the issue (#12)
 - Game logic in src/game/ must have unit tests. Write the failing test first.

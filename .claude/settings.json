@@ -7,7 +7,7 @@
       "Bash(npm run typecheck)",
       "Bash(npm run build)"
     ],
-    "ask": ["Bash(git push:*)"]
+    "ask": ["Bash(git push:*)", "Bash(gh pr merge:*)"]
   },
   "hooks": {
     "Stop": [
