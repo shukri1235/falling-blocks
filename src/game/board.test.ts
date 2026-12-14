@@ -64,8 +64,10 @@ describe('getCell', () => {
   it.each([
     [-1, 0],
     [22, 0],
+    [0, -1],
     [0, 10],
     [0.5, 0],
+    [NaN, 0],
   ])('throws for (%d, %d)', (row, col) => {
     expect(() => getCell(createBoard(), row, col)).toThrow(RangeError);
   });
