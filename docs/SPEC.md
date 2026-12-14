@@ -97,7 +97,8 @@ Settings take effect at once and are saved automatically.
 
 ### 4.7 Audio
 - **Sound effects:** move, rotate, hard drop / lock, line clear (1–3 lines), 4-line clear (its own sound), level up, game over, menu select.
-- **Music:** **one** looping background track, original or royalty-free with a license that allows it (see Open questions).
+- **Music:** **one** short looping background tune.
+- **All audio is generated in code** with the Web Audio API: no audio files, so no licences are needed.
 - Following browser autoplay rules, audio starts only after the player's first interaction (for example, the first key press on the menu).
 
 ### 4.8 Visual style
@@ -229,5 +230,5 @@ No back-to-back, combo or T-spin bonuses in v1.0. Line-clear points use the leve
 ## 12. Open questions
 1. **Final game name and logo** (must not use the "Tetris" trademark if published).
 2. **Gravity table:** confirm the proposed formula or set hand-tuned values per level.
-3. **Music source:** compose an original track or pick a royalty-free one; record its license.
-4. **Sound effect source:** make our own or use a CC0 pack.
+3. ~~**Music source:** compose an original track or pick a royalty-free one; record its license.~~ **Answered:** generated in code (see §4.7).
+4. ~~**Sound effect source:** make our own or use a CC0 pack.~~ **Answered:** generated in code (see §4.7).
