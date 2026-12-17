@@ -4,7 +4,7 @@
 |---|---|
 | **Status** | Draft, ready for review |
 | **Date** | 2026-12-14 |
-| **Working title** | "Browser Tetris" (placeholder; see [Open questions](#12-open-questions)) |
+| **Working title** | "Falling Blocks" (placeholder; see [Open questions](#12-open-questions)) |
 
 ---
 
